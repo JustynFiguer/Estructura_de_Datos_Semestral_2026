@@ -8,7 +8,7 @@ Proyecto final — Tema 6 (Bloque B)
 
 - Kenneth Castillo
 - Karina Morán
-- Justiniano Figueroa
+- Justiniano Figueroa 8-473-150
 
 ---
 
