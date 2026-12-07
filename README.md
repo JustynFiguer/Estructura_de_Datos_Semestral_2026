@@ -165,8 +165,8 @@ turnos-hospitalarios/
 > **Completar por el equipo antes de entregar. Debe ser honesta y verificable.**
 
 - **Herramienta usada:** Claude (Anthropic). Profesor se utilizo ejemplos 
-- **Para qué se usó:** generar el código base, las pruebas unitarias y este README a partir de la guía del proyecto.
-- **Qué hizo el equipo:** [Describir qué leyeron, modificaron o agregaron].
+- **Para qué se usó:** Ayudar a generar el código base osea la estructura basica, las pruebas unitarias y axiliar de redaccion del Readmi como guia del proyecto.
+- **Qué hizo el equipo:** El equipo trabajo de la logica del proyecto y de que forma abordarlo, plasmar las 3 estructura de datos que fueron pedidas por usted profesor, individualmente buscar ejemplos de algoritmos paea desarrollar, con la mejor calidad estructural de la App.
 - **Cómo se verificó la salida:** [Ej.: se ejecutaron las pruebas; se probó cada opción del menú; cada integrante explicó una estructura sin ayuda; se revisó el Big-O].
 - **Qué se corrigió o rechazó de lo que sugirió la IA:** [Completar].
 
